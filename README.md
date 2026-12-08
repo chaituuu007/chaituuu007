@@ -55,17 +55,22 @@
 </div>
 
 
-
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/chaituuu007
-- LinkedIn: Add your LinkedIn profile URL
+<p align="left">
 
----
+<a href="https://github.com/chaituuu007">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
 
-<div align="center">
-⭐ Thanks for visiting my profile!
-</div>
+<a href="https://www.linkedin.com/in/yalamanchili-chaitanya-6b0ba032b/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+</p>
+
+
+
 
 <!--
 **chaituuu007/chaituuu007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
