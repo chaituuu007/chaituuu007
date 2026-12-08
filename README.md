@@ -39,19 +39,21 @@
 | [A/B Testing Checkout](https://github.com/chaituuu007/ab-testing-checkout) | A/B testing and experiment analysis |
 
 
+
 ## 📈 GitHub Stats
 
 <div align="center">
 
 ### My GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=chaituuu007&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub statistics">
+<img src="https://github-stats-extended.vercel.app/api?username=chaituuu007&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub statistics">
 
 ### Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaituuu007&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=chaituuu007&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages">
 
 </div>
+
 
 
 ## 🤝 Connect With Me
