@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="chaitanya-superhero.gif" width="350">
+</p>## Hi there 👋
 
 <!--
 **chaituuu007/chaituuu007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
