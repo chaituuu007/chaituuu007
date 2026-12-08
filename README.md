@@ -1,6 +1,63 @@
-<p align="center">
-  <img src="chaitanya-superhero.gif" width="350">
-</p>## Hi there 👋
+
+<div align="center">
+
+# Hi, I'm Chaitanya 👋
+
+### Aspiring Data Analyst | AI Enthusiast | Cybersecurity Learner
+
+<img src="chaitanya-superhero.gif" width="320" alt="Chaitanya superhero animation">
+
+*Turning data into insights and learning to build secure technology.*
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech student specializing in Cyber Security
+- 📊 Interested in Data Analytics, Business Intelligence and AI
+- 🔐 Exploring Cybersecurity and Ethical Hacking
+- 🌱 Learning Python, SQL, data analysis and problem-solving
+- 🤝 Open to learning and collaborating on projects
+
+## 🧰 Skills & Tools
+
+**Data Analytics:** Python, SQL, Pandas, NumPy, Matplotlib, Excel
+
+**Business Intelligence:** Power BI, Tableau
+
+**Development & Security:** Git, GitHub, Cybersecurity fundamentals
+
+## 📂 Featured Projects
+
+| Project | Description |
+|---|---|
+| [Customer Churn Prediction](https://github.com/chaituuu007/customer-churn-prediction) | Customer churn analysis and prediction |
+| [Interactive BI Dashboard](https://github.com/chaituuu007/interactive-bi-dashboard) | Interactive business intelligence dashboard |
+| [Web Traffic Analytics](https://github.com/chaituuu007/web-traffic-analytics) | Website traffic analysis |
+| [A/B Testing Checkout](https://github.com/chaituuu007/ab-testing-checkout) | A/B testing and experiment analysis |
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=chaituuu007&show_icons=true&theme=tokyonight" height="165">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaituuu007&layout=compact&theme=tokyonight" height="165">
+
+</div>
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/chaituuu007
+- LinkedIn: Add your LinkedIn profile URL
+
+---
+
+<div align="center">
+⭐ Thanks for visiting my profile!
+</div>
 
 <!--
 **chaituuu007/chaituuu007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
